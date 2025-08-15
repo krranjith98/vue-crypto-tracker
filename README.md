@@ -28,3 +28,4 @@ npm run dev
 
 ## 🔗 CoinGecko Attribution
 Data provided by CoinGecko public API.
+"# vue-crypto-tracker" 
